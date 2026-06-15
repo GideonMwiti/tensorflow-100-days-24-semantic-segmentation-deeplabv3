@@ -1,0 +1,15 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local downloads
+deeplabv3.tflite
+test_dog.jpg
+test_image.jpg
+fallback_image.jpg
+
+# OS files
+.DS_Store
+Thumbs.db
